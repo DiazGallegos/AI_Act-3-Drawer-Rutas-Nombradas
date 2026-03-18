@@ -23,3 +23,13 @@ Cada página debe tener un AppBar naranja.
 En el body, muestra una imagen de GitHub centrada de 200x200 píxeles con bordes redondeados (ClipRRect) y un texto descriptivo debajo.
 
 Estilo: Asegura que el texto de contacto en el Drawer no cause 'Bottom Overflow' usando MainAxisSize.min y un diseño limpio."
+
+<img width="1231" height="805" alt="image" src="https://github.com/user-attachments/assets/3512f428-ca95-437f-bc4a-07378c5d30be" />
+<img width="526" height="803" alt="image" src="https://github.com/user-attachments/assets/e88f686e-95c8-4565-97b9-99adbad3c973" />
+<img width="532" height="819" alt="image" src="https://github.com/user-attachments/assets/0ae92da9-42a7-4dd4-aa5e-6102aa738f05" />
+<img width="1257" height="823" alt="image" src="https://github.com/user-attachments/assets/dcd9bcc0-d5fd-4b29-898b-df5700c9e548" />
+
+<img width="505" height="806" alt="image" src="https://github.com/user-attachments/assets/9ee8216a-529a-4a77-aef3-d6a4dfe6fdac" />
+<img width="1239" height="804" alt="image" src="https://github.com/user-attachments/assets/fad08e24-1125-4ef1-8ebb-6ec22ee84f6e" />
+<img width="1221" height="818" alt="image" src="https://github.com/user-attachments/assets/f7bd51ae-70f8-451a-b0eb-e4a0e75f3251" />
+<img width="526" height="819" alt="image" src="https://github.com/user-attachments/assets/52866430-e5d9-4ad9-8f54-5bae4af8fe7f" />
